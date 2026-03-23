@@ -84,6 +84,9 @@ login_button = WebDriverWait(driver, 10).until(
 # 直接點擊
 login_button.click()
 
+print(driver.current_activity)
+print(driver.contexts)
+
 # 等待首頁出現充值按鈕，確認登入成功
 recharge_button = WebDriverWait(driver, 10).until(
     EC.presence_of_element_located((AppiumBy.ACCESSIBILITY_ID, "充值"))
